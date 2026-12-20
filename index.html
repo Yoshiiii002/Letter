@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Nikol</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+        }
+    }
+    </script>
+</head>
+<body>
+
+    <div class="intro" id="envelope-intro">
+        <button class="mail-button" id="open-envelope" type="button" aria-label="Open it!">
+            <span class="envelope" aria-hidden="true">
+                <span class="envelope-letter">♥</span>
+                <span class="envelope-back"></span>
+                <span class="envelope-flap"></span>
+                <span class="envelope-pocket"></span>
+            </span>
+            <span class="open-prompt">Open it! Nikol HAHAHA</span>
+        </button>
+    </div>
+
+    <div class="paper-stage" id="paper-stage" aria-label="The surprise letter">
+        <canvas id="fireworks"></canvas>
+        <div id="flower-scene">
+            <canvas id="ascii-view" aria-label="A three-dimensional ASCII bouquet of flowers"></canvas>
+        </div>
+
+        <div class="message" id="message" aria-hidden="true">
+            Hi, Kaikai Iloveyouuu
+        </div>
+        <button class="restart-button" id="restart-button" type="button" aria-label="Restart the surprise">
+            REPLAY?
+        </button>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
